@@ -1,0 +1,21 @@
+# env / secrets
+.env
+*.env
+
+# python
+**/__pycache__/
+**/*.pyc
+**/.venv/
+
+# node/react
+**/node_modules/
+**/dist/
+**/.vite/
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
